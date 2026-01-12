@@ -46,7 +46,7 @@ This platform allows users to browse products, manage carts, and experience a sm
 
 ## 🚀 Live Demo
 
-- Frontend: [neo-grocery-frontend.vercel.app](https://neo-grocery-frontend.vercel.app/)
+- Frontend: [https://shikderzone.com/](https://shikderzone.com)
 - Admin: [neo-grocery-client.vercel.app](https://neo-grocery-client.vercel.app/)
 
 ## ⚡ Features
