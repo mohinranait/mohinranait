@@ -29,8 +29,8 @@
 
 ## 👨‍💻 About & Experience
 
-- 🚀 **Full-Stack Developer** with **2+ years of experience** (since March 2024) designing and shipping production web apps across **MERN**, **Next.js**, **Prisma**, and **PostgreSQL**.
-- 💼 **Experience:** Web Developer at **SDB IT** (Mar 2025 – Present) &amp; Frontend Developer / Jr. Frontend Developer at **TS4U** (Mar 2024 – Feb 2025) · Associated with **Akaar IT Ltd.** · 📍 Uttara, Dhaka.
+- 🚀 **Full-Stack Developer** with **3+ years of experience** (since March 2024) designing and shipping production web apps across **MERN**, **Next.js**, **Prisma**, and **PostgreSQL**.
+- 💼 **Experience:** Currently working at **Akaar IT Ltd.** (Present) · Previously **SDB IT** &amp; **TS4U** (Since Mar 2024) · 📍 Uttara, Dhaka.
 - ⚙️ **Core Focus:** Multi-vendor e-commerce architectures, type-safe REST APIs (**Express 5 + Zod + Prisma + PostgreSQL**), role-based dashboards, and payment integrations (**Stripe** &amp; **SSLCommerz**).
 - 📫 **Get in touch:** [ebrahimit49@gmail.com](mailto:ebrahimit49@gmail.com) · [ebrahim-delta.vercel.app](https://ebrahim-delta.vercel.app/)
 
