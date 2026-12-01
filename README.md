@@ -1,133 +1,162 @@
-![The San Juan Mountains are beautiful!](https://raw.githubusercontent.com/mohinranait/mohinranait/main/images/MERN%20Stack%20Developer.png "San Juan Mountains")
+<div align="center">
+  <img src="https://raw.githubusercontent.com/mohinranait/mohinranait/main/images/full-stack-developer-banner.jpg" alt="MD. Ebrahim - Full-Stack Web Developer" width="100%" />
 
-# 👋 Hi, I'm MD. Ebrahim
+  <h1>👋 Hi, I'm MD. Ebrahim</h1>
+  <p>
+    <strong>Full-Stack Web Developer</strong> &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; Prisma &nbsp;·&nbsp; PostgreSQL &nbsp;·&nbsp; MongoDB
+  </p>
+  <p>
+    Building scalable full-stack web applications, multi-vendor e-commerce platforms, and directory/ERP systems with clean architecture and modern UI.
+  </p>
 
-🚀 **Frontend Developer | React.js | Next.js | TypeScript**
-
-I’m passionate about building modern, scalable, and user-friendly web applications. I love writing clean code, solving problems, and continuously learning new technologies.
-
-## 📬 Connect with Me
-
-- **Email:** ebrahimit49@gmail.com
-- **GitHub:** [github.com/mohinranait](https://github.com/mohinranait)
-- **LinkedIn:** [linkedin.com/in/mohinrana](https://www.linkedin.com/in/mohinrana/)
-- **Portfolio:** [ebrahim-beta.vercel.app](https://ebrahim-beta.vercel.app)
+  <p>
+    <a href="https://ebrahim-delta.vercel.app/" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="https://www.linkedin.com/in/mohinrana/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:ebrahimit49@gmail.com">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://github.com/mohinranait" target="_blank">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
+</div>
 
 ---
 
-### Profile State
+## 👨‍💻 About & Experience
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=mohinranait&theme=violet-punch&border_radius=4&mode=weekly)](https://git.io/streak-stats)
+- 🚀 **Full-Stack Developer** with **2+ years of experience** (since March 2024) designing and shipping production web apps across **MERN**, **Next.js**, **Prisma**, and **PostgreSQL**.
+- 💼 **Experience:** Web Developer at **SDB IT** (Mar 2025 – Present) &amp; Frontend Developer / Jr. Frontend Developer at **TS4U** (Mar 2024 – Feb 2025) · Associated with **Akaar IT Ltd.** · 📍 Uttara, Dhaka.
+- ⚙️ **Core Focus:** Multi-vendor e-commerce architectures, type-safe REST APIs (**Express 5 + Zod + Prisma + PostgreSQL**), role-based dashboards, and payment integrations (**Stripe** &amp; **SSLCommerz**).
+- 📫 **Get in touch:** [ebrahimit49@gmail.com](mailto:ebrahimit49@gmail.com) · [ebrahim-delta.vercel.app](https://ebrahim-delta.vercel.app/)
 
-## Skills
-
-### Languages
-
-[![My Skills](https://skillicons.dev/icons?i=javascript,typescript,php,html,css&perline=6)](https://skillicons.dev)
-
-### Frontend
-
-[![My Skills](https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,scss,bootstrap&perline=6)](https://skillicons.dev)
-
-### Backend
-
-[![My Skills](https://skillicons.dev/icons?i=nodejs,express,mongodb&perline=3)](https://skillicons.dev)
-
-### Tools
-
-[![My Skills](https://skillicons.dev/icons?i=git,github,vscode,figma,docker,vercel,netlify&perline=7)](https://skillicons.dev)
-
-## Projects
-
-# 🛒 Neo Grocery – Online Grocery Shop
-
-A modern **online grocery shopping web application** built with **Next.js, React.js, and TailwindCSS**.  
-This platform allows users to browse products, manage carts, and experience a smooth and responsive UI.
-
-## 🚀 Live Demo
-
-- Frontend: [https://shikderzone.com/](https://shikderzone.com)
-- Admin: [neo-grocery-client.vercel.app](https://neo-grocery-client.vercel.app/)
-
-## ⚡ Features
-
-✅ User-friendly UI with modern design  
-✅ Product listing with categories  
-✅ Cart management system  
-✅ Responsive design (mobile & desktop)  
-✅ API integration for dynamic data  
-✅ Authentication (JWT based)  
-✅ Built with clean and scalable code
+---
 
 ## 🛠️ Tech Stack
 
-- **Frontend:** Next.js, React.js, TypeScript, TailwindCSS
-- **Backend (planned/partial):** Node.js, Express.js
-- **Authentication:** JWT
-- **Database (future scope):** MongoDB / MySQL
-- **Deployment:** Vercel
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | [![Languages](https://skillicons.dev/icons?i=ts,js,php,html,css&perline=6)](https://skillicons.dev) |
+| **Frontend** | [![Frontend](https://skillicons.dev/icons?i=nextjs,react,redux,tailwind,sass,bootstrap&perline=6)](https://skillicons.dev) |
+| **Backend, ORM & DB** | [![Backend and Databases](https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,mongodb,mysql,firebase&perline=7)](https://skillicons.dev) |
+| **Tools & Platforms** | [![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,docker,vercel,netlify&perline=7)](https://skillicons.dev) |
 
-## 📌 Status
-
-🚧 Currently under development – core features are implemented and more updates are on the way.
+> **Ecosystem & Libraries:** `TanStack Query` · `Shadcn UI` · `Mantine` · `Ant Design` · `Mongoose` · `Zod` · `JWT / NextAuth` · `Socket.io` · `Cloudinary` · `Stripe` · `SSLCommerz` · `Neon Serverless Postgres` · `Biome`
 
 ---
 
-# 🛒 <b>Uminex E-commerce using MERN Stack</b>
+## 🚀 Featured Projects
 
-( <i> 2023 – Present </i>)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛍️ Shopora – Multi-Vendor E-commerce</h3>
+      <p>
+        <a href="https://github.com/mohinranait/shopora-server" target="_blank">
+          <img src="https://img.shields.io/badge/Backend_Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Shopora Server" />
+        </a>
+        <a href="https://github.com/mohinranait/shopora-frontend" target="_blank">
+          <img src="https://img.shields.io/badge/Frontend_Repo-0284C7?style=flat-square&logo=github&logoColor=white" alt="Shopora Frontend" />
+        </a>
+      </p>
+      <p>Hybrid multi-vendor e-commerce platform with 17 backend API modules covering seller wallets &amp; payouts, product variants, orders/fulfillment, coupons, returns/refunds, and analytics.</p>
+      <p><strong>Stack:</strong> Next.js, TypeScript, Express 5, Prisma ORM, PostgreSQL, Zod, Cloudinary</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏠 RentSheba – Directory Platform</h3>
+      <p>
+        <a href="https://github.com/mohinranait/rentsheba-directory" target="_blank">
+          <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="RentSheba GitHub" />
+        </a>
+      </p>
+      <p>Full-stack rental &amp; service directory application featuring interactive Leaflet maps, OTP verification, role-based JWT authentication, and media management.</p>
+      <p><strong>Stack:</strong> Next.js, TypeScript, Prisma (<code>@prisma/adapter-pg</code>), PostgreSQL, Leaflet, Cloudinary, Biome</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏥 PH Healthcare – Appointment API</h3>
+      <p>
+        <a href="https://github.com/mohinranait/ph-helthcare-backend" target="_blank">
+          <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="PH Healthcare GitHub" />
+        </a>
+      </p>
+      <p>Scalable healthcare &amp; doctor-appointment REST API built with type-safe PostgreSQL modeling, JWT authentication, and Cloudinary integration.</p>
+      <p><strong>Stack:</strong> Node.js, Express 5, TypeScript, Prisma, PostgreSQL, JWT, Cloudinary, Biome</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎿 GearUp – Gear Rental Platform</h3>
+      <p>
+        <a href="https://github.com/mohinranait/Sports-Outdoor-Gear-Rental-Platform" target="_blank">
+          <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GearUp GitHub" />
+        </a>
+      </p>
+      <p>Sports &amp; outdoor gear rental backend with role-based access control (Customer, Provider, Admin), stock validation, reviews, and SSLCommerz payment integration.</p>
+      <p><strong>Stack:</strong> TypeScript, Prisma ORM, JWT &amp; RBAC, SSLCommerz, Vercel</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 Neo Grocery – Online Grocery Shop</h3>
+      <p>
+        <a href="https://shikderzone.com" target="_blank">
+          <img src="https://img.shields.io/badge/Storefront-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Neo Grocery Storefront" />
+        </a>
+        <a href="https://neo-grocery-client.vercel.app/" target="_blank">
+          <img src="https://img.shields.io/badge/Admin-1F2937?style=flat-square&logo=vercel&logoColor=white" alt="Neo Grocery Admin" />
+        </a>
+        <a href="https://github.com/mohinranait/Neo-grocery-frontend" target="_blank">
+          <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Neo Grocery GitHub" />
+        </a>
+      </p>
+      <p>Online grocery shopping platform &amp; admin panel with variable product uploads, multi-filter browsing, cart management, and JWT authentication.</p>
+      <p><strong>Stack:</strong> Next.js, React.js, TypeScript, Redux, Tailwind CSS, Node.js, MongoDB</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ Uminex – MERN E-commerce</h3>
+      <p>
+        <a href="https://uminex-ecommerce-client.vercel.app" target="_blank">
+          <img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Uminex Live" />
+        </a>
+        <a href="https://github.com/mohinranait/uminex-ecommerce-client" target="_blank">
+          <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Uminex Repo" />
+        </a>
+      </p>
+      <p>Full-featured e-commerce platform with role-based Firebase auth, Stripe checkout, order analytics dashboard, variant selection, and real-time admin–customer chat.</p>
+      <p><strong>Stack:</strong> React.js, TanStack Query, Redux, Tailwind CSS, Node.js, Express, MongoDB, Stripe, Firebase</p>
+    </td>
+  </tr>
+</table>
 
-- Role base firebase authentication
-- Live chat ( admin and customers)
-- Frontend: React.js, TanStackQuery, axios, Tailwindcss
-- Backend: Node.js and Express.js ( Mongoose)
-- Live: https://uminex-ecommerce-client.vercel.app
-- Github: https://github.com/mohinranait/uminex-ecommerce-client
-- A normal visitor can create an account here and purchase the product of his choice. Payment can be made through Stripe. You can view your order history on your dashboard. Get analytics about its activity, orders. he wanted Can apply to become an admin.
-- An admin has the maximum power of this website. Who can control all these websites.
-- <b>Note</b>: This is my private repository. Contact me if you want to see.
-  <br>
-  <br>
-  <br>
+<details>
+  <summary><strong>📂 More Full-Stack &amp; Earlier Projects</strong></summary>
+  <br />
+  <ul>
+    <li><strong><a href="https://github.com/mohinranait/plamo-saas-ecommerce-server">Plamo SaaS E-commerce Server</a></strong> — Multi-tenant SaaS e-commerce API using Express 5, TypeScript, Prisma, PostgreSQL, Zod, and Cloudinary.</li>
+    <li><strong><a href="https://github.com/mohinranait/salon-camestry">Salon Camestry</a></strong> — Full-stack salon web app built with Next.js, TypeScript, Prisma (MongoDB), Base UI, and Cloudinary.</li>
+    <li><strong><a href="https://github.com/mohinranait/neon-db-server">Neon Serverless Postgres API</a></strong> — Backend starter &amp; API setup powered by Neon serverless PostgreSQL and TypeScript.</li>
+    <li><strong><a href="https://github.com/mohinranait/houseRent-task-using-nextjs">HomeRent – Rental Management</a></strong> (<a href="https://rent-house-using-nextjs.vercel.app/">Live Demo</a>) — Role-based property &amp; appointment booking app with Next.js, Redux, SCSS, Express, and MongoDB.</li>
+    <li><strong><a href="https://github.com/mohinranait/online-course-selling">CourseLog – Course Marketplace</a></strong> (<a href="https://online-course-silling-website.web.app/">Live Demo</a>) — Online course platform with weekly module uploads, JWT auth, React, Express, and MongoDB.</li>
+    <li><strong><a href="https://github.com/mohinranait/assignment-12-client">PMOR – Community Forum</a></strong> (<a href="https://assignment-12-5d967.web.app/">Live Demo</a>) — Post &amp; comment platform with Stripe $30 membership upgrade and admin moderation using TanStack Query &amp; MERN.</li>
+  </ul>
+</details>
 
-### ✔ <b>HomeRent - (MERN)</b> -
+---
 
-( <i> 2024 </i>)
+## 📊 GitHub Stats
 
-- Frontend: Next.JS, Redux, SCSS, Axios,
-- Backend: Node.js and Express.js ( Mongoose)
-- Database: MongoDB
-- JWT authenticaion and Secure API
-- All Responsive
-- Live: https://rent-house-using-nextjs.vercel.app/
-- Github: https://github.com/mohinranait/houseRent-task-using-nextjs
-- RentHouse Appoinment management website created by Latest techonology. Any visitor created an a account and select her role (Renter, Owner). Owner user can be publish a appoinment. and manage her appoinment in your owner dashboard. and user base role can be booking appoinment. There appoinment already booking present monthe.. then can't be bookent current month.  
-  <br>
+<div align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://github-readme-streak-stats.herokuapp.com?user=mohinranait&theme=tokyonight&border_radius=8&mode=weekly" alt="MD. Ebrahim's GitHub Streak" />
+  </a>
+</div>
 
-✔ <b>CourseLog - MERN</b> <i>2023</i>
+<br />
 
-- Frontend: React.js, Axios, Tailwindcss
-- Backend: Node.js and Express.js ( Mongoose)
-- Database : MongoDB
-- JWT authenticaion
-- Responsive layout
-- Live: https://online-course-silling-website.web.app/
-- Github: https://github.com/mohinranait/online-course-selling
-- Online course sales website built with MERN stack. Any login user can enroll in the course. And
-  can sell the course. Modules can be uploaded on a weekly basis..
-
- <br>
-
-### ✔ <b>PMOR | Online conversation website using posts</b> -
-
-( <i> 2023 </i>)
-
-- Frontend: React.js, TanStackQuery, Axios, Tailwindcss
-- Backend: Node.js and Express.js ( Mongoose)
-- Database: MongoDB
-- Live: https://assignment-12-5d967.web.app/
-- Github: https://github.com/mohinranait/assignment-12-client
-- A user can create an account. When creating an account, he will be a normal user, and he will be able to share up to five posts. If he updates his profile with $30 payment by stripe. Then he can post unlimited. Posts can be shared on social media. Users can comment if they want. Other users can report that comment. Admin can delete or publish that report comment.
-  <br>
-  <br>
-  <br>
+<div align="center">
+  <sub>Thanks for stopping by! Explore my <a href="https://github.com/mohinranait?tab=repositories">90+ repositories</a> or <a href="mailto:ebrahimit49@gmail.com">get in touch</a>.</sub>
+</div>
