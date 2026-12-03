@@ -42,10 +42,10 @@
 | :--- | :--- |
 | **Languages** | [![Languages](https://skillicons.dev/icons?i=ts,js,php,html,css&perline=6)](https://skillicons.dev) |
 | **Frontend** | [![Frontend](https://skillicons.dev/icons?i=nextjs,react,redux,tailwind,sass,bootstrap&perline=6)](https://skillicons.dev) |
-| **Backend, ORM & DB** | [![Backend and Databases](https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,mongodb,mysql,firebase&perline=7)](https://skillicons.dev) |
+| **Backend, ORM & DB** | [![Backend and Databases](https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,mongodb,redis,mysql,firebase&perline=8)](https://skillicons.dev) |
 | **Tools & Platforms** | [![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,docker,vercel,netlify&perline=7)](https://skillicons.dev) |
 
-> **Ecosystem & Libraries:** `TanStack Query` · `Shadcn UI` · `Mantine` · `Ant Design` · `Mongoose` · `Zod` · `JWT / NextAuth` · `Socket.io` · `Cloudinary` · `Stripe` · `SSLCommerz` · `Neon Serverless Postgres` · `Biome`
+> **Ecosystem & Libraries:** `TanStack Query` · `Shadcn UI` · `Mantine` · `Ant Design` · `Mongoose` · `Zod` · `JWT / NextAuth` · `Socket.io` · `Cloudinary` · `Stripe` · `SSLCommerz` · `Nodemailer` · `Recharts` · `Leaflet` · `Biome`
 
 ---
 
@@ -56,65 +56,46 @@
     <td width="50%" valign="top">
       <h3>🛍️ Shopora – Multi-Vendor E-commerce</h3>
       <p>
-        <a href="https://github.com/mohinranait/shopora-server" target="_blank">
-          <img src="https://img.shields.io/badge/Backend_Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Shopora Server" />
+        <a href="https://shopora-flame.vercel.app/" target="_blank">
+          <img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Shopora Live" />
         </a>
         <a href="https://github.com/mohinranait/shopora-frontend" target="_blank">
-          <img src="https://img.shields.io/badge/Frontend_Repo-0284C7?style=flat-square&logo=github&logoColor=white" alt="Shopora Frontend" />
+          <img src="https://img.shields.io/badge/Frontend-181717?style=flat-square&logo=github&logoColor=white" alt="Shopora Frontend" />
+        </a>
+        <a href="https://github.com/mohinranait/shopora-server" target="_blank">
+          <img src="https://img.shields.io/badge/Backend-181717?style=flat-square&logo=github&logoColor=white" alt="Shopora Server" />
         </a>
       </p>
-      <p>Hybrid multi-vendor e-commerce platform with 17 backend API modules covering seller wallets &amp; payouts, product variants, orders/fulfillment, coupons, returns/refunds, and analytics.</p>
-      <p><strong>Stack:</strong> Next.js, TypeScript, Express 5, Prisma ORM, PostgreSQL, Zod, Cloudinary</p>
+      <p>Hybrid multi-vendor e-commerce marketplace supporting direct products and third-party sellers, backed by 17 API modules for seller wallets &amp; payouts, variants, orders, coupons, returns, and analytics.</p>
+      <p><strong>Stack:</strong> Next.js 16, React 19, TypeScript, Tailwind CSS v4, Shadcn UI, Redux Toolkit, Express 5, Prisma 8, PostgreSQL, Zod, Cloudinary</p>
     </td>
     <td width="50%" valign="top">
       <h3>🏠 RentSheba – Directory Platform</h3>
       <p>
+        <a href="https://rentsheba.vercel.app/" target="_blank">
+          <img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="RentSheba Live" />
+        </a>
         <a href="https://github.com/mohinranait/rentsheba-directory" target="_blank">
           <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="RentSheba GitHub" />
         </a>
       </p>
-      <p>Full-stack rental &amp; service directory application featuring interactive Leaflet maps, OTP verification, role-based JWT authentication, and media management.</p>
-      <p><strong>Stack:</strong> Next.js, TypeScript, Prisma (<code>@prisma/adapter-pg</code>), PostgreSQL, Leaflet, Cloudinary, Biome</p>
+      <p>Local business &amp; service directory for Bangladesh featuring division-based filtering, verified listings, tiered plans, interactive Leaflet maps, OTP verification, Redis caching, and automated emails.</p>
+      <p><strong>Stack:</strong> Next.js 16, TypeScript, Tailwind CSS v4, Shadcn UI, Prisma, PostgreSQL, Redis, Leaflet, Cloudinary, Nodemailer</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏥 PH Healthcare – Appointment API</h3>
+      <h3>💇‍♀️ Salon Suite – Shear Chemistry</h3>
       <p>
-        <a href="https://github.com/mohinranait/ph-helthcare-backend" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="PH Healthcare GitHub" />
+        <a href="https://salon-mu-smoky.vercel.app/" target="_blank">
+          <img src="https://img.shields.io/badge/Live_Demo-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Salon Suite Live" />
+        </a>
+        <a href="https://github.com/mohinranait/salon-camestry" target="_blank">
+          <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Salon Suite GitHub" />
         </a>
       </p>
-      <p>Scalable healthcare &amp; doctor-appointment REST API built with type-safe PostgreSQL modeling, JWT authentication, and Cloudinary integration.</p>
-      <p><strong>Stack:</strong> Node.js, Express 5, TypeScript, Prisma, PostgreSQL, JWT, Cloudinary, Biome</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎿 GearUp – Gear Rental Platform</h3>
-      <p>
-        <a href="https://github.com/mohinranait/Sports-Outdoor-Gear-Rental-Platform" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GearUp GitHub" />
-        </a>
-      </p>
-      <p>Sports &amp; outdoor gear rental backend with role-based access control (Customer, Provider, Admin), stock validation, reviews, and SSLCommerz payment integration.</p>
-      <p><strong>Stack:</strong> TypeScript, Prisma ORM, JWT &amp; RBAC, SSLCommerz, Vercel</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛒 Neo Grocery – Online Grocery Shop</h3>
-      <p>
-        <a href="https://shikderzone.com" target="_blank">
-          <img src="https://img.shields.io/badge/Storefront-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Neo Grocery Storefront" />
-        </a>
-        <a href="https://neo-grocery-client.vercel.app/" target="_blank">
-          <img src="https://img.shields.io/badge/Admin-1F2937?style=flat-square&logo=vercel&logoColor=white" alt="Neo Grocery Admin" />
-        </a>
-        <a href="https://github.com/mohinranait/Neo-grocery-frontend" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Neo Grocery GitHub" />
-        </a>
-      </p>
-      <p>Online grocery shopping platform &amp; admin panel with variable product uploads, multi-filter browsing, cart management, and JWT authentication.</p>
-      <p><strong>Stack:</strong> Next.js, React.js, TypeScript, Redux, Tailwind CSS, Node.js, MongoDB</p>
+      <p>Full-stack luxury salon suites platform with a custom CMS admin panel, interactive suite floor plan, build-out tracker, VIP waitlist lead capture, tour booking &amp; beauty-pro directory, and SMTP email automation.</p>
+      <p><strong>Stack:</strong> Next.js 16, TypeScript, Tailwind CSS v4, Shadcn UI, Prisma 8, MongoDB, Zod, Jose, Cloudinary, Nodemailer</p>
     </td>
     <td width="50%" valign="top">
       <h3>⚡ Uminex – MERN E-commerce</h3>
@@ -126,24 +107,11 @@
           <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Uminex Repo" />
         </a>
       </p>
-      <p>Full-featured e-commerce platform with role-based Firebase auth, Stripe checkout, order analytics dashboard, variant selection, and real-time admin–customer chat.</p>
-      <p><strong>Stack:</strong> React.js, TanStack Query, Redux, Tailwind CSS, Node.js, Express, MongoDB, Stripe, Firebase</p>
+      <p>Full-featured MERN e-commerce platform with Firebase authentication, Stripe checkout, order history &amp; analytics dashboard, admin role requests, real-time Socket.io chat, and full admin control panel.</p>
+      <p><strong>Stack:</strong> React 18, TanStack Query, Tailwind CSS, Socket.io, Node.js, Express, MongoDB (Mongoose), Stripe, Firebase</p>
     </td>
   </tr>
 </table>
-
-<details>
-  <summary><strong>📂 More Full-Stack &amp; Earlier Projects</strong></summary>
-  <br />
-  <ul>
-    <li><strong><a href="https://github.com/mohinranait/plamo-saas-ecommerce-server">Plamo SaaS E-commerce Server</a></strong> — Multi-tenant SaaS e-commerce API using Express 5, TypeScript, Prisma, PostgreSQL, Zod, and Cloudinary.</li>
-    <li><strong><a href="https://github.com/mohinranait/salon-camestry">Salon Camestry</a></strong> — Full-stack salon web app built with Next.js, TypeScript, Prisma (MongoDB), Base UI, and Cloudinary.</li>
-    <li><strong><a href="https://github.com/mohinranait/neon-db-server">Neon Serverless Postgres API</a></strong> — Backend starter &amp; API setup powered by Neon serverless PostgreSQL and TypeScript.</li>
-    <li><strong><a href="https://github.com/mohinranait/houseRent-task-using-nextjs">HomeRent – Rental Management</a></strong> (<a href="https://rent-house-using-nextjs.vercel.app/">Live Demo</a>) — Role-based property &amp; appointment booking app with Next.js, Redux, SCSS, Express, and MongoDB.</li>
-    <li><strong><a href="https://github.com/mohinranait/online-course-selling">CourseLog – Course Marketplace</a></strong> (<a href="https://online-course-silling-website.web.app/">Live Demo</a>) — Online course platform with weekly module uploads, JWT auth, React, Express, and MongoDB.</li>
-    <li><strong><a href="https://github.com/mohinranait/assignment-12-client">PMOR – Community Forum</a></strong> (<a href="https://assignment-12-5d967.web.app/">Live Demo</a>) — Post &amp; comment platform with Stripe $30 membership upgrade and admin moderation using TanStack Query &amp; MERN.</li>
-  </ul>
-</details>
 
 ---
 
